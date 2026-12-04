@@ -14,7 +14,7 @@ const PRODUTOS = {
   'celular': {
     nome: 'Celular sem Medo',
     arquivos: [
-      { r2: 'celular-guia.pdf', nome: 'Celular sem Medo - Guia completo.pdf', titulo: 'E-book completo', sub: 'PDF, tamanho A4, 24 páginas' },
+      { r2: 'celular-guia.pdf', nome: 'Celular sem Medo - Guia completo.pdf', titulo: 'E-book completo', sub: 'PDF, tamanho A4, 26 páginas ilustradas' },
       { r2: 'celular-bonus1-carta.pdf', nome: 'Bonus 1 - Celular sem Medo (tamanho Carta).pdf', titulo: 'Bônus 1: tamanho Carta', sub: 'o mesmo e-book, para impressora comum' },
       { r2: 'celular-bonus2-kit.pdf', nome: 'Bonus 2 - Kit para imprimir.pdf', titulo: 'Bônus 2: kit para imprimir', sub: 'cartaz, checklist e cartão de emergência' },
     ],
@@ -22,7 +22,7 @@ const PRODUTOS = {
   'aposentadoria': {
     nome: 'Aposentadoria Protegida',
     arquivos: [
-      { r2: 'aposentadoria-guia.pdf', nome: 'Aposentadoria Protegida - Guia completo.pdf', titulo: 'E-book completo', sub: 'PDF, tamanho A4, 22 páginas' },
+      { r2: 'aposentadoria-guia.pdf', nome: 'Aposentadoria Protegida - Guia completo.pdf', titulo: 'E-book completo', sub: 'PDF, tamanho A4, 23 páginas ilustradas' },
       { r2: 'aposentadoria-bonus1-carta.pdf', nome: 'Bonus 1 - Aposentadoria Protegida (tamanho Carta).pdf', titulo: 'Bônus 1: tamanho Carta', sub: 'o mesmo e-book, para impressora comum' },
       { r2: 'aposentadoria-bonus2-planilha.xlsx', nome: 'Bonus 2 - Orcamento do Aposentado.xlsx', titulo: 'Bônus 2: planilha Orçamento do Aposentado', sub: 'abre no Excel, no Google Planilhas ou no celular' },
     ],
