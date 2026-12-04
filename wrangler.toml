@@ -1,0 +1,11 @@
+name = "guias50mais"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[[r2_buckets]]
+binding = "ARQUIVOS"
+bucket_name = "guias50mais-arquivos"
+
+[[kv_namespaces]]
+binding = "LINKS"
+id = "COLE_AQUI_O_ID_DO_KV"
